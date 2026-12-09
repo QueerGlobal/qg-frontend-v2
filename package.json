@@ -77,5 +77,8 @@
     "@typescript-eslint/parser": "^5.59.6",
     "eslint": "^7.30.0",
     "eslint-plugin-react": "^7.32.2"
+  },
+  "overrides": {
+    "tar": "npm:empty-npm-package@1.0.0"
   }
 }
