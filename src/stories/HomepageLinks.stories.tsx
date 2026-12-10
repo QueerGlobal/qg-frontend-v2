@@ -1,16 +1,13 @@
-import React, { ComponentProps } from 'react';
-
-import { Story } from '@storybook/react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import HomepageLinks from '../components/homepageLinks/HomepageLinks';
 
-export default {
-    title: 'Landing Page Links',
-    component: HomepageLinks,
-};
+const meta = {
+  title: 'Landing Page Links',
+  component: HomepageLinks,
+} satisfies Meta<typeof HomepageLinks>;
 
-const Template: Story<ComponentProps <typeof HomepageLinks>> = (args) => (
-    <HomepageLinks {...args} />
-);
+export default meta;
 
-export const Links = Template.bind({});
-Links.args = {};
+type Story = StoryObj<typeof meta>;
+
+export const Links: Story = {};
