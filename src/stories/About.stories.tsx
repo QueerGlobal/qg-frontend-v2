@@ -1,16 +1,13 @@
-import React, { ComponentProps } from 'react';
-
-import { Story } from '@storybook/react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import AboutComponent from '../components/about/About';
 
-export default {
-    title: 'About',
-    component: AboutComponent,
-};
+const meta = {
+  title: 'About',
+  component: AboutComponent,
+} satisfies Meta<typeof AboutComponent>;
 
-const Template: Story<ComponentProps <typeof AboutComponent>> = (args) => (
-    <AboutComponent {...args} />
-);
+export default meta;
 
-export const About = Template.bind({});
-About.args = {};
+type Story = StoryObj<typeof meta>;
+
+export const About: Story = {};

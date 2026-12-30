@@ -19,11 +19,11 @@ const NavBar: FC = () => {
 	const [profileThumbnail, setProfileThumbnail] = useState("");
 	const [messages, setMessages] = useState(3);
 
-	const MessagesIcon = () => {
+	const renderMessagesIcon = () => {
 		if (messages > 0) return <MessagesContainer>{messages}</MessagesContainer>;
 	};
 
-	const ProfilePic = () => {
+	const renderProfilePic = () => {
 		return <ProfileThumbCont src={profileThumbnail ? profileThumbnail : "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn4.iconfinder.com%2Fdata%2Ficons%2Flove-wins%2F500%2FRainbow_Military-512.png&f=1&nofb=1"} alt="Profile Thumbnail" />
 	}
 
@@ -118,7 +118,7 @@ const NavBar: FC = () => {
 
 					{/** PROFILE DROPDOWN MENU */}
 					<BottomNavLinks id="bottom-links">
-						{ProfilePic()}
+						{renderProfilePic()}
 						<NavDropdown
 							id="profile"
 							title={
@@ -129,7 +129,7 @@ const NavBar: FC = () => {
 						>
 							<NavDropdownItemContainer>
 								<NavDropdownItem href="/edit-profile">EDIT PROFILE</NavDropdownItem>
-								<NavDropdownItem href="/messages">{MessagesIcon()} MESSAGES</NavDropdownItem>
+								<NavDropdownItem href="/messages">{renderMessagesIcon()} MESSAGES</NavDropdownItem>
 								<NavDropdownItem href="/notifications">NOTIFICATIONS</NavDropdownItem>
 								<NavDropdownItem href="/help">HELP/SUPPORT</NavDropdownItem>
 								<NavDropdownItem href="/feedback">GIVE FEEDBACK</NavDropdownItem>

@@ -2,7 +2,7 @@
 
 Version 2.0.0
 
-FYI: This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app). Final page routes tbd.
+FYI: This project was bootstrapped with Create React App and now builds with [Vite](https://vite.dev). It needs Node 22 (see `.nvmrc`). Final page routes tbd.
 
 Bi-monthly meetings for the development team is held on Google Meet, every Tuesday evening at 8 pm EST.
 
@@ -53,16 +53,16 @@ Here's a rough list of Adobe XD views of the main routes:
 
 ## Available Scripts
 
-In the project directory, you can run `npm start`
+In the project directory:
 
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-
-Run `npm test` for info on [running tests](https://facebook.github.io/create-react-app/docs/running-tests)
-
-Run `npm run build` for info on [deployment](https://facebook.github.io/create-react-app/docs/deployment). 
+- `npm start` runs the Vite dev server. Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- `npm test` runs the tests with [Vitest](https://vitest.dev) in watch mode, and `npm run test:ci` runs them once.
+- `npm run typecheck` runs the TypeScript compiler without emitting files.
+- `npm run build` writes a production build to `build/`, and `npm run preview` serves it locally.
+- `npm run storybook` and `npm run build-storybook` run and build Storybook.
 
 ---
 
 ## Deployment
 
-Info: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+`npm run build` produces a static site in `build/`. See Vite's [static deploy guide](https://vite.dev/guide/static-deploy).
